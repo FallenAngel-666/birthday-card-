@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Surprise!</title>
+    <!-- Premium Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Mesh Background -->
+    <div class="mesh-bg"></div>
+
+    <!-- Initial Gift Screen -->
+    <div id="gift-popup" class="screen active">
+        <div class="gift-card">
+            <span class="gift-icon">🎁</span>
+            <h1>A Special Gift for You</h1>
+            <p style="color: #888; margin-bottom: 1rem;">Tap to unlock your surprise</p>
+            <button id="open-btn">Open Now</button>
+        </div>
+    </div>
+
+    <!-- Cake Scene -->
+    <div id="cake-scene" class="screen">
+        <div class="cake-container">
+            <div class="cake">
+                <div class="plate"></div>
+                <div class="layer bottom"></div>
+                <div class="layer middle"></div>
+                <div class="layer top"></div>
+                <div class="icing"></div>
+                <div class="candles">
+                    <div class="candle"><div class="flame"></div></div>
+                    <div class="candle"><div class="flame"></div></div>
+                    <div class="candle"><div class="flame"></div></div>
+                </div>
+            </div>
+            <p class="hint-text">Make a wish...</p>
+        </div>
+    </div>
+
+    <!-- Celebration Screen -->
+    <div id="celebration-popup" class="screen">
+        <div class="celebration-content">
+            <h1 class="typing-text">Happy Birthday, Mariya Merlina!</h1>
+            <p class="sub-text">May your day be as amazing as you are ✨</p>
+        </div>
+    </div>
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
